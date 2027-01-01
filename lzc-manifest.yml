@@ -14,8 +14,8 @@ application:
 services:
   stremio:
     # tsaridas/stremio-docker:v1.2.16
-    # upstream: tsaridas/stremio-docker:v1.3.20
-    image: registry.lazycat.cloud/czyt/tsaridas/stremio-docker:6e271913b1ba5f59
+    # upstream: tsaridas/stremio-docker:v1.3.21
+    image: registry.lazycat.cloud/czyt/tsaridas/stremio-docker:9157c529576b30f2
     environment:
       - NO_CORS=1
       - AUTO_SERVER_URL=1
